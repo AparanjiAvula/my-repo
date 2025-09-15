@@ -1,0 +1,82 @@
+/* 🔵 General container */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* 🔵 Heading */
+h1 {
+  font-weight: 700;
+  color: #333;
+  text-align: center;
+}
+
+/* 🔵 User card overrides */
+.card {
+  border: 2px solid #000;   /* black border */
+  border-radius: 12px;
+  text-align: center;       /* center text */
+  margin-top: 10px;         /* 🔥 add 10px gap at the top of each card */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* 🔵 Card body with vertical alignment */
+.card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;  
+  justify-content: center;
+}
+
+/* 🔵 Avatar image */
+.card img {
+  border: 3px solid #000;  
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+/* 🔵 Text tweaks */
+.card-title {
+  margin-bottom: 10px;
+  font-size: 1.25rem;
+  color: #222;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: #444;
+  margin: 4px 0;
+}
+
+/* 🔵 Loader container */
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+/* 🔵 Spinner (loader) */
+.spinner {
+  width: 60px;
+  height: 60px;
+  border: 6px solid #ddd;
+  border-top: 6px solid #007bff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
